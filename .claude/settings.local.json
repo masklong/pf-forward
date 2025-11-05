@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo pfctl:*)",
+      "Read(//etc/pf.anchors/**)",
+      "Read(//private/etc/**)",
+      "Bash(lsof:*)",
+      "Bash(chmod:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
